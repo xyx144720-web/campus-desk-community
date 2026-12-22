@@ -1,0 +1,15 @@
+# Optional Cloudflare Pages CLI deployment. Copy to repository root as wrangler.toml.
+# Replace every placeholder with your own project and your own D1 database ID.
+# Do NOT put CAMPUS_LOGIN_KEY here. Set as an encrypted Pages secret.
+name = "your-campus-project"
+pages_build_output_dir = "./dist/cloudflare"
+compatibility_date = "2026-01-01"
+
+[vars]
+APP_ORIGIN = "https://your-campus-project.example.invalid"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "your-own-database"
+database_id = "REPLACE_WITH_YOUR_OWN_D1_DATABASE_ID"
+migrations_dir = "server/migrations"

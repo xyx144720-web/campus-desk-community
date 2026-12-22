@@ -1,0 +1,22 @@
+# Never commit personal records, credentials, deployment bindings or build outputs.
+dist/
+**/dist/
+**/build/
+**/toolchain/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+.dev.vars
+server/wrangler.toml
+*.sqlite*
+*.db
+*.log
+backups/
+__pycache__/
+.DS_Store

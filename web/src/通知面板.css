@@ -1,0 +1,24 @@
+/* Notification companion uses existing Campus Desk material and typography. */
+.notify-home{display:flex;align-items:center;text-align:left;gap:13px;width:100%;min-height:72px;padding:15px 20px;margin:0 0 18px;border-radius:21px;background:var(--card);box-shadow:var(--shadow);border:1px solid var(--line2)}
+.notify-home .notify-badge{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:14px;color:var(--accent);background:var(--accent-soft)}
+.notify-home b{font-size:16px;display:block}
+.notify-home small,.notify-event small{display:block;color:var(--text2);line-height:1.55;font-size:13px}
+.notify-home>.ico{margin-left:auto;color:var(--muted)}
+.notify-layout{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);align-items:start;gap:16px}
+.notify-card{min-width:0;padding:18px}
+.notify-card h2{font-size:19px;line-height:1.5}
+.notify-setup,.notify-event-info{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.notify-setup p,.notify-copy{margin:8px 0;color:var(--text2);font-size:14px;line-height:1.65}
+.notify-status{white-space:nowrap;padding:6px 10px;border-radius:12px;color:var(--accent);background:var(--accent-soft);font-size:12px;font-weight:600}
+.notify-actions,.notify-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.notify-actions .btn,.notify-filters .btn,.notify-token .btn,.notify-card .sec-hd .btn{min-height:44px}
+.notify-card .notify-actions{margin-top:12px}
+.notify-filters{margin-top:12px}
+.notify-event{padding:16px 0;border-bottom:1px solid var(--line2)}
+.notify-event:last-child{border-bottom:none}
+.notify-event-info b{font-size:16px;line-height:1.65;font-weight:650}
+.notify-dot{width:10px;height:10px;flex:none;border-radius:50%;background:#64748b}
+.notify-delivery{background:#12a150}.notify-course{background:#4b6ef5}.notify-fee{background:#c47b00}
+.notify-confirmed{display:flex;align-items:center;min-height:44px;color:var(--ok);font-size:13px;gap:5px}
+.notify-token input{font-family:monospace;font-size:13px;min-width:0;width:100%}
+@media(max-width:760px){.notify-layout{grid-template-columns:minmax(0,1fr);gap:12px}.notify-card{padding:16px}.notify-home{padding:12px 16px}.notify-filters .btn{flex:1;justify-content:center;padding-inline:5px;gap:3px}}
